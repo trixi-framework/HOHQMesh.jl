@@ -67,11 +67,6 @@ addCurveToInnerBoundary!(p, edge1, "inner3")
 addCurveToInnerBoundary!(p, edge2, "inner3")
 addCurveToInnerBoundary!(p, edge3, "inner3")
 
-# Create and add a refinement region at the centroid of this triangular inner boundary
-
-center = newRefinementCenter("region", "smooth", [-2.0, -0.8, 0.0], 0.15, 0.5)
-addRefinementRegion!(p, center)
-
 # Plot the project model curves and background grid
 
 if isdefined(Main, :Makie)
