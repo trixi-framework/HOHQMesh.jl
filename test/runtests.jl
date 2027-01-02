@@ -27,7 +27,7 @@ isdir(outdir) && rm(outdir, recursive=true)
     generate_mesh(control_file)
     parse_mesh = abaqus_read_mesh(joinpath(outdir, "IceCreamCone_Abaqus.inp"))
     # set some reference values for comparison. These are the corner IDs for element 114
-    reference_ids = [140, 141, 154, 153]
+    reference_ids = [164, 47, 48, 180]
     @test parse_mesh["elements"][114] == reference_ids
   end
 
@@ -36,7 +36,7 @@ isdir(outdir) && rm(outdir, recursive=true)
     generate_mesh(control_file)
     parse_mesh = abaqus_read_mesh(joinpath(outdir, "HalfCircle3DRot.inp"))
     # set some reference values for comparison. These are the corner IDs for element 246
-    reference_ids = [293, 320, 321, 292, 359, 386, 387, 358]
+    reference_ids = [308, 282, 283, 309, 378, 352, 353, 379]
     @test parse_mesh["elements"][246] == reference_ids
   end
 

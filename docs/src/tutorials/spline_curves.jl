@@ -174,17 +174,6 @@ addCurveToInnerBoundary!(spline_project, edge3, "inner3")
 # by `3.1`, `3.2`, and `3.3`.
 spline_project.plt #hide
 
-# ### Additional refinement
-
-# This triangular inner boundary introduces sharp corners that may cause issues when the
-# mesh generator attempts to find points along the boundary curves. As such, we add a
-# refinement region at the centroid of the triangular boundary with a smaller mesh
-# resolution of $h=0.15$.
-center = newRefinementCenter("region", "smooth", [-2.0, -0.8, 0.0], 0.15, 0.5)
-addRefinementRegion!(spline_project, center)
-
-spline_project.plt #hide
-
 # ## Generate the mesh
 
 # With the background grid, outer boundary curve, and all inner boundary curves added to the `spline_project` we are ready to generate the mesh.
