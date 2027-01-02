@@ -18,16 +18,6 @@
       number of iterations = 15
    \end{SPRING_SMOOTHER}
 
-   \begin{REFINEMENT_REGIONS}
-         \begin{REFINEMENT_CENTER}
-            name = region
-            w = 0.5
-            x0 = [-2.0,-0.8,0.0]
-            type = smooth
-            h = 0.15
-         \end{REFINEMENT_CENTER}
-   \end{REFINEMENT_REGIONS}
-
 \end{CONTROL_INPUT}
 
 \begin{MODEL}
